@@ -1,7 +1,7 @@
 const skills = [
-  { category: 'Frontend', items: ['JavaScript', 'React', 'Vue', 'Angular', 'Next.js', 'TypeScript', 'Three.js', 'RxJS'] },
-  { category: 'Design', items: ['Figma', 'Design Systems', 'UX Research'] },
-  { category: 'Systems', items: ['OAuth', 'Real-time Data', 'Architecture'] },
+  { category: 'Frontend', items: ['JavaScript', 'React', 'Vue', 'Angular', 'Next.js', 'TypeScript', 'Three.js', 'RxJS', 'Qt', 'Python'] },
+  { category: 'Design', items: ['Figma', 'Design Systems', 'UX Research', 'HMI'] },
+  { category: 'Systems', items: ['OAuth', 'Real-time Data', 'Architecture', 'PLC'] },
   { category: 'Certifications', items: ['UX Masterclass', 'Scrum Master', 'Product Owner', 'Software Architecture', 'Cybersecurity'] },
 ]
 
