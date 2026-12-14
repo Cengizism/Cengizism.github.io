@@ -1,4 +1,4 @@
-const tags = ['React', 'TypeScript', 'Next.js', 'Figma', 'Design Systems', 'UX Design', 'Frontend Architecture']
+const tags = ['React', 'TypeScript', 'Next.js', 'Figma', 'Design Systems', 'UX Design', 'HMI', 'Frontend Architecture']
 
 export default function AboutSection() {
   return (

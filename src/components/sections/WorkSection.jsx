@@ -1,9 +1,9 @@
 const work = [
-  { period: 'now', company: 'Blue Radix', role: 'Frontend Architect' },
+  { period: '2026', company: 'InnoGI', role: 'Lead UX & Frontend Engineer' },
+  { period: '2026', company: 'Blue Radix', role: 'Frontend Architect' },
   { period: '2025', company: 'PhotonFirst', role: 'Frontend Engineer' },
   { period: '2023', company: 'MapXact', role: 'UX Developer' },
   { period: '2022', company: 'JOZ', role: 'UX Designer' },
-  { period: '2017', company: 'KPN', role: 'UX Designer' },
 ]
 
 export default function WorkSection() {
