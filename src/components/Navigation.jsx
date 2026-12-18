@@ -8,7 +8,7 @@ export default function Navigation({ activeSection, setActiveSection }) {
           key={section}
           onClick={() => setActiveSection(section)}
           className={[
-            'flex-1 py-3 bg-transparent border-none text-[0.65rem] tracking-[0.08em] cursor-pointer transition-all duration-200',
+            'flex-1 py-3 bg-transparent text-[0.65rem] tracking-[0.08em] cursor-pointer transition-all duration-200',
             'border-b -mb-px',
             activeSection === section
               ? 'border-violet-500 text-violet-600 dark:text-violet-400'
